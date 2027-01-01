@@ -41,3 +41,13 @@ body.pad kbd:empty{display:none}
 #keys{background:#06080a}
 .rec.job{grid-template-columns:1fr auto;padding:9px 0}.rec.job b{display:block;font-size:17px}.rec.job.done{opacity:.65}#inv:has([data-k=tabjobs][aria-pressed=true]) #inv-mats{visibility:hidden}#inv-list .none{color:var(--dim);max-width:34ch}
 @media(max-height:480px){#inv-list{flex:none;overflow:visible}.bag .bar2{gap:4px 14px}}
+/* buttons that look like buttons */
+nav button,.back,.ends button,.acts button,.last button,#map-close,#note-close,#btn-go{display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border-radius:5px;background:rgba(40,48,54,.78);border:1px solid rgba(217,212,199,.26);transition:background .15s,border-color .15s}
+nav{gap:8px}nav button{min-width:min(270px,70vw)}.ends{gap:12px;margin-top:18px}.ends button{min-height:44px;font-size:17px}.acts{gap:10px}
+:is(nav button,.back,.ends button,.acts button,.last button,#map-close,#btn-go):is(:hover,:focus-visible){background:var(--rust);border-color:var(--rust);color:#fff;transform:none}
+#btn-resume,#btn-continue,#dead-load,#done-next,#btn-go{border-color:var(--rust);background:rgba(120,58,26,.72)}
+.acts kbd,.last kbd,#map-close kbd,#note-close kbd{padding:4px 8px;font-size:13px;background:var(--ink);color:var(--night);border-color:var(--ink)}
+#note-close{margin-top:12px;background:#5a1f10;border-color:#5a1f10;color:#f1e6d6}#note-close:is(:hover,:focus-visible){background:#7a2c17;color:#fff;transform:none}#note-close kbd{background:#f1e6d6;color:#241e14}
+.seg{display:flex;flex-wrap:wrap;gap:5px}.seg button{background:rgba(40,48,54,.6);border-radius:4px;color:var(--ink)}.seg button:hover:not(.on){background:rgba(64,76,84,.9)}.key:hover{background:rgba(40,48,54,.7)}
+#levels button{padding:6px 12px;margin-bottom:5px;border-radius:4px;background:rgba(16,20,23,.66)}#map-close{margin-top:8px}
+@media(max-height:560px){nav{gap:5px 10px}nav button{min-width:0;padding:5px 12px;min-height:38px}}
